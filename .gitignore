@@ -1,0 +1,32 @@
+# Build outputs
+/app/*.exe
+/check/*.exe
+/check/*.png
+/check/*.log
+/check/appearance-*/
+/check/probe-*/
+/check/local-check-*/
+/check/release-test-*/
+/check/unused-*/
+/dist/*.tmp
+
+# Runtime data, local configuration and secrets
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+**/.codex-pirten/
+**/pirten/
+**/bin/
+**/obj/
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
